@@ -1,0 +1,50 @@
+.card-border {
+  border: 4px solid #1b263b;
+}
+
+.property-card {
+  position: relative;
+  min-height: 37rem;
+}
+
+.property-type {
+  position: absolute;
+  background-color: rgba($color: #415a77, $alpha: 0.8);
+  padding: 0.3rem 2rem;
+  font-weight: bold;
+  border-bottom-right-radius: 1rem;
+  color: white;
+}
+
+.price {
+  position: absolute;
+  color: white;
+  right: 0;
+  top: 10.9rem;
+  background-color: rgba($color: #415a77, $alpha: 0.8);
+  padding: 0.3rem 2rem;
+  font-weight: bold;
+  border-top-left-radius: 1rem;
+}
+
+.card-footer {
+  display: flex;
+  justify-content: space-between;
+  background-color: #778da9;
+}
+
+.small-text {
+  font-weight: bold;
+}
+
+.card {
+  margin: 0 auto;
+}
+
+.card-img-top {
+  cursor: pointer;
+}
+
+.card-title {
+  cursor: pointer;
+}

@@ -1,0 +1,33 @@
+<form
+  class="container-md form-bg login-page"
+  (ngSubmit)="login()"
+  [formGroup]="loginForm"
+>
+  <div class="col mt-2">
+    <label for="email" class="form-label">E-mail</label>
+    <input
+      type="email"
+      class="form-control"
+      id="email"
+      formControlName="email"
+    />
+  </div>
+  <div class="col mt-2">
+    <label for="password" class="form-label">Password</label>
+    <input
+      type="password"
+      class="form-control"
+      id="password"
+      formControlName="password"
+    />
+  </div>
+  <div class="col mt-md-5 text-center">
+    <button class="btn">Login</button>
+    <p class="register-text"><a routerLink="register">or register</a></p>
+  </div>
+  <div class="col mt-md-2 text-center">
+    <p class="forgot-text">
+      <a (click)="forgotPassword()">Forgot password?</a>
+    </p>
+  </div>
+</form>

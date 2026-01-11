@@ -1,0 +1,40 @@
+.property {
+  background-color: #778da9;
+  border: 4px solid white;
+  border-radius: 10px;
+  color: #1b263b;
+  font-weight: bold;
+  // text-align: center;
+  display: flex;
+  justify-content: space-between;
+  padding: 0.5rem 1rem;
+}
+
+.card {
+  max-width: 55rem;
+  margin: 0 auto;
+}
+
+fa-icon {
+  margin-right: 0.4rem;
+}
+
+.agent {
+  background-color: #778da9;
+  border: 4px solid white;
+  border-radius: 10px;
+  color: #1b263b;
+  font-weight: bold;
+  // text-align: center;
+  display: flex;
+  justify-content: space-between;
+  padding: 0.5rem 1rem;
+}
+
+.card-title {
+  cursor: pointer;
+}
+
+.card-img-top {
+  cursor: pointer;
+}

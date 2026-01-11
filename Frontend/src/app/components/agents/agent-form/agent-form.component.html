@@ -1,0 +1,73 @@
+<form
+  class="container-md form-bg property-form"
+  [formGroup]="agentForm"
+  (ngSubmit)="saveAgent()"
+>
+  <div class="mb-3">
+    <label for="image" class="form-label">Image link</label>
+    <input
+      type="text"
+      class="form-control"
+      id="image"
+      formControlName="image"
+      (change)="onImageChange()"
+    />
+    <small *ngIf="image?.invalid && image?.dirty"> Image required.</small>
+  </div>
+  <div *ngIf="imagePreview" class="text-center">
+    <img class="image-preview" [src]="imagePreview" alt="" />
+  </div>
+  <div class="mb-3">
+    <label for="agent-name" class="form-label">Agent name</label>
+    <input
+      type="text"
+      class="form-control"
+      id="agent-name"
+      formControlName="name"
+    />
+    <small *ngIf="name?.invalid && name?.dirty">
+      Min length: 3 character.</small
+    >
+  </div>
+  <div class="row mt-3">
+    <div class="col-md-6 col-sm-12">
+      <label for="phone" class="form-label">Phone</label>
+      <input
+        type="text"
+        class="form-control"
+        id="phone"
+        formControlName="phone"
+      />
+      <small *ngIf="phone?.invalid && phone?.dirty">Min 10.</small>
+    </div>
+    <div class="col-md-6 col-sm-12">
+      <label for="email" class="form-label">Email</label>
+      <input
+        type="text"
+        class="form-control"
+        id="email"
+        formControlName="email"
+      />
+      <small *ngIf="email?.invalid && email?.dirty"
+        >Please use valid e-mail.</small
+      >
+    </div>
+  </div>
+  <div class="mb-3">
+    <label for="description" class="form-label">About</label>
+    <textarea
+      class="form-control"
+      id="about"
+      formControlName="about"
+      rows="3"
+    ></textarea>
+    <small *ngIf="about?.invalid && about?.dirty"
+      >Min length: 10 character. Max: 500 character.</small
+    >
+  </div>
+  <div class="col mt-md-5 text-center">
+    <button type="submit" class="btn" [disabled]="agentForm.invalid">
+      Save
+    </button>
+  </div>
+</form>

@@ -1,0 +1,38 @@
+<div
+  class="card shadow-lg card-border property-card border-5"
+  style="max-width: 22rem"
+>
+  <div class="property-type">{{ property.type }}</div>
+  <div class="price">
+    {{ property.price | currency : "USD" : "symbol" : "1.0" }}
+  </div>
+  <img
+    [src]="
+      property.image
+        ? property.image
+        : '../../../../assets/images/house_placeholder.jpg'
+    "
+    class="card-img-top"
+    alt="Image from a property"
+    style="height: 13rem"
+    [routerLink]="['/property', property._id]"
+  />
+  <div class="card-body">
+    <h5 class="card-title" [routerLink]="['/property', property._id]">
+      {{ property.name }}
+    </h5>
+    <p class="card-text">
+      {{ property.description }}
+    </p>
+  </div>
+  <div class="card-footer">
+    <fa-icon [icon]="faBed"></fa-icon>
+    <small class="small-text">{{ property.bedrooms }}</small>
+    <fa-icon [icon]="faBathtub"></fa-icon>
+    <small class="small-text">{{ property.bathrooms }}</small>
+    <fa-icon [icon]="faWarehouse"></fa-icon>
+    <small class="small-text">{{ property.garage }}</small>
+    <fa-icon [icon]="faPenSquare"></fa-icon>
+    <small class="small-text">{{ property.squaremeter }}</small>
+  </div>
+</div>

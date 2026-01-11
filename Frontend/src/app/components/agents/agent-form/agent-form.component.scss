@@ -1,0 +1,31 @@
+.form-bg {
+  background-color: #778da9;
+  padding: 1.5rem;
+  margin-top: 5rem;
+}
+
+.form-label {
+  font-weight: bold;
+}
+
+.btn {
+  width: 10rem;
+  background-color: #1b263b;
+  color: #e0e1dd;
+}
+
+.property-form {
+  max-width: 60rem;
+}
+
+input[type="file"] {
+  visibility: hidden;
+}
+
+.image-preview {
+  height: 15rem;
+  margin: 1rem 0;
+  img {
+    height: 100%;
+  }
+}

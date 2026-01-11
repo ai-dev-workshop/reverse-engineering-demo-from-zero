@@ -1,0 +1,46 @@
+<form
+  class="container-md form-bg register-page"
+  (ngSubmit)="register()"
+  [formGroup]="registerForm"
+>
+  <div class="col">
+    <label for="name" class="form-label">Name</label>
+    <input type="name" class="form-control" id="name" formControlName="name" />
+    <small *ngIf="name?.invalid && name?.dirty">Min length: 5 character.</small>
+  </div>
+  <div class="col mt-2">
+    <label for="email" class="form-label">E-mail</label>
+    <input
+      type="email"
+      class="form-control"
+      id="email"
+      formControlName="email"
+    />
+    <small *ngIf="email?.invalid && email?.dirty">We need valid e-mil.</small>
+  </div>
+  <div class="col mt-2">
+    <label for="password" class="form-label">Password</label>
+    <input
+      type="password"
+      class="form-control"
+      id="password"
+      formControlName="password"
+    />
+    <small *ngIf="password?.invalid && password?.dirty"
+      >Password must contain more than 8 characters, 1 numeric, 1 upper case
+      letter, and 1 special character.</small
+    >
+  </div>
+  <div class="col mt-2">
+    <label for="password-confirm" class="form-label">Password confirm</label>
+    <input
+      type="password"
+      class="form-control"
+      id="password-confirm"
+      formControlName="passwordConfirm"
+    />
+  </div>
+  <div class="col mt-md-5 text-center">
+    <button class="btn">Register</button>
+  </div>
+</form>

@@ -1,0 +1,34 @@
+.card-container {
+  padding: 1rem;
+}
+
+.form-bg {
+  background-color: #778da9;
+  padding: 1.5rem;
+}
+
+.form-label {
+  font-weight: bold;
+}
+
+.btn {
+  width: 10rem;
+}
+
+.sort-btn {
+  width: 3rem;
+  margin-left: 1rem;
+  .sort-icons {
+    font-size: 1rem;
+    color: black;
+  }
+}
+
+.sort-active {
+  background-color: #1b263b;
+  border: #1b263b;
+  .sort-icons {
+    font-size: 1rem;
+    color: white;
+  }
+}

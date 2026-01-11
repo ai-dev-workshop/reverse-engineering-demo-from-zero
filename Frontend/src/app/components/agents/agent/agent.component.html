@@ -1,0 +1,65 @@
+<div class="container-md my-5">
+  <div class="card mb-3">
+    <img
+      [src]="
+        agent?.image ? agent?.image : 'assets/images/agent_placeholder.jpg'
+      "
+      class="card-img-top"
+      alt="Image from agent"
+    />
+    <div class="card-body">
+      <h5 class="card-title">{{ agent?.name }}</h5>
+      <p class="card-text">
+        {{ agent?.about }}
+      </p>
+      <div class="container-fluid">
+        <div class="row">
+          <div class="col-lg-6 col-md-12 col-sm-12 agent">
+            <fa-icon [icon]="faPhone"></fa-icon> <span>{{ agent?.phone }}</span>
+          </div>
+          <div class="col-lg-6 col-md-12 col-sm-12 agent">
+            <fa-icon [icon]="faMailBulk"></fa-icon
+            ><span>{{ agent?.email }}</span>
+          </div>
+        </div>
+      </div>
+    </div>
+    <h5 class="text-center my-3">Managed properties:</h5>
+    <section *ngIf="agent?.properties">
+      <table class="table table-striped">
+        <thead>
+          <tr>
+            <th scope="col">Image</th>
+            <th scope="col">Property Name</th>
+            <th scope="col">Type</th>
+            <th scope="col">City</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr *ngFor="let property of agent?.properties">
+            <td>
+              <img
+                class="table-img align-middle"
+                [src]="
+                  property.image
+                    ? property.image
+                    : 'assets/images/property_placeholder.jpg'
+                "
+                [routerLink]="['/property', property._id]"
+                alt="Photo about a property"
+              />
+            </td>
+            <td
+              class="property-name align-middle"
+              [routerLink]="['/property', property._id]"
+            >
+              {{ property.name }}
+            </td>
+            <td class="align-middle">{{ property.type }}</td>
+            <td class="align-middle">{{ property.city }}</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+  </div>
+</div>

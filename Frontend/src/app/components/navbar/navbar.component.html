@@ -1,0 +1,104 @@
+<nav class="navbar navbar-expand-lg navbar-dark" id="bg-navbar">
+  <div class="container-fluid">
+    <a class="navbar-brand" routerLink="/">
+      <img src="../../../assets/images/house.svg" alt="" width="40" />
+      New Home Property</a
+    >
+    <button
+      class="navbar-toggler"
+      type="button"
+      data-bs-toggle="collapse"
+      data-bs-target="#navbarSupportedContent"
+      aria-controls="navbarSupportedContent"
+      aria-expanded="false"
+      aria-label="Toggle navigation"
+    >
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+      <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+        <li class="nav-item">
+          <a class="nav-link active" aria-current="page" routerLink="/">Home</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" *ngIf="!user" routerLink="login">Login</a>
+        </li>
+        <li class="nav-item dropdown" *ngIf="user && user.role == 'admin'">
+          <a
+            class="nav-link dropdown-toggle"
+            href="#"
+            role="button"
+            data-bs-toggle="dropdown"
+            aria-expanded="false"
+          >
+            {{ user && user.name ? user.name : "Admin options" }}
+          </a>
+          <ul class="dropdown-menu">
+            <li>
+              <a class="dropdown-item" routerLink="manage-properties"
+                >Manage properties</a
+              >
+            </li>
+            <li>
+              <a class="dropdown-item" routerLink="property-form"
+                >Upload property</a
+              >
+            </li>
+            <li><hr class="dropdown-divider" /></li>
+            <li>
+              <a class="dropdown-item" routerLink="manage-agents"
+                >Manage agents</a
+              >
+            </li>
+            <li>
+              <a class="dropdown-item" routerLink="agent-form">Upload agent</a>
+            </li>
+            <li><hr class="dropdown-divider" /></li>
+            <li>
+              <a class="dropdown-item" routerLink="manage-users"
+                >Manage users</a
+              >
+            </li>
+            <li><hr class="dropdown-divider" /></li>
+            <!-- <li>
+              <a class="dropdown-item" routerLink="updatepassword"
+                >Update password</a
+              >
+            </li> -->
+            <li>
+              <a class="dropdown-item logout" (click)="logout()">Logout</a>
+            </li>
+          </ul>
+        </li>
+        <li class="nav-item dropdown" *ngIf="user && user.role == 'user'">
+          <a
+            class="nav-link dropdown-toggle"
+            href="#"
+            role="button"
+            data-bs-toggle="dropdown"
+            aria-expanded="false"
+          >
+            {{ user && user.name ? user.name : "User options" }}
+          </a>
+          <ul class="dropdown-menu">
+            <li>
+              <a class="dropdown-item" routerLink="property-form"
+                >Upload property</a
+              >
+            </li>
+            <li><hr class="dropdown-divider" /></li>
+            <li>
+              <a class="dropdown-item" routerLink="updatepassword"
+                >Update password</a
+              >
+            </li>
+            <li><hr class="dropdown-divider" /></li>
+            <li>
+              <a class="dropdown-item logout" (click)="logout()">Logout</a>
+            </li>
+          </ul>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>

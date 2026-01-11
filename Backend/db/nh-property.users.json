@@ -1,0 +1,74 @@
+[{
+  "_id": {
+    "$oid": "64593041c22d180942475323"
+  },
+  "name": "Kovács Anna",
+  "email": "user2@gmail.com",
+  "role": "user",
+  "password": "$2a$12$qA6ijgRzGHCyezo9vS3WRuNhN379i0jAxPZ/Xwe96.TUq1Vx9PBj2",
+  "createdAt": {
+    "$date": "2023-05-08T17:24:17.603Z"
+  },
+  "updatedAt": {
+    "$date": "2023-05-17T09:13:51.872Z"
+  },
+  "__v": 0,
+  "passwordChangedAt": {
+    "$date": "2023-05-17T09:13:42.391Z"
+  },
+  "refreshToken": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJuYW1lIjoiS292w6FjcyBBbm5hIiwiZW1haWwiOiJ1c2VyMkBnbWFpbC5jb20iLCJyb2xlIjoidXNlciIsInVzZXJfaWQiOiI2NDU5MzA0MWMyMmQxODA5NDI0NzUzMjMiLCJpYXQiOjE2ODQzMTQ4MzF9.jjhHB8rZeLLHjwinnHxUX8Y7SDluABm7WV4TEBvnMuI"
+},
+{
+  "_id": {
+    "$oid": "642ff2e80f1d66133b17ff8a"
+  },
+  "name": "Test Géza",
+  "email": "user@gmail.com",
+  "role": "user",
+  "password": "$2a$12$kiW7Seh0BZOQVGzCCjPXEeKKRYBzpFuzReCrK9UdYLXcxBUWxqiHq",
+  "createdAt": {
+    "$date": "2023-04-07T10:39:36.901Z"
+  },
+  "updatedAt": {
+    "$date": "2023-05-02T09:28:46.259Z"
+  },
+  "__v": 0,
+  "passwordChangedAt": {
+    "$date": "2023-04-23T10:19:16.157Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "642fe5650f1d66133b17ff6a"
+  },
+  "name": "Koller István",
+  "email": "admin@gmail.com",
+  "role": "admin",
+  "password": "$2a$12$rprnpKg1ycuGLQZ2EB.BPuw42N2g2CvqF0OCww.nSx4cTiPczybii",
+  "createdAt": {
+    "$date": "2023-04-07T09:41:57.876Z"
+  },
+  "updatedAt": {
+    "$date": "2023-05-17T09:12:54.257Z"
+  },
+  "__v": 0,
+  "passwordChangedAt": {
+    "$date": "2023-05-17T06:37:45.629Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6434481e185d4a810f14f30e"
+  },
+  "name": "John Doe",
+  "email": "jd@gmail.com",
+  "role": "user",
+  "password": "$2a$12$eWW83rrj4qfWsF5G2MHzue1WZfwt303LAsXYkCTQhS39IzhYX.85O",
+  "createdAt": {
+    "$date": "2023-04-10T17:32:14.778Z"
+  },
+  "updatedAt": {
+    "$date": "2023-04-10T17:32:14.778Z"
+  },
+  "__v": 0
+}]

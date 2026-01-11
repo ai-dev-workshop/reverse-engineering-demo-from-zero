@@ -1,0 +1,23 @@
+<table class="table table-striped">
+  <thead>
+    <tr>
+      <th scope="col">User name</th>
+      <th scope="col">Email</th>
+      <th scope="col">Role</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr *ngFor="let user of list$ | async">
+      <td>{{ user.name }}</td>
+      <td>{{ user.email }}</td>
+      <td>{{ user.role }}</td>
+      <td class="d-flex justify-content-start">
+        <fa-icon
+          class="px-3"
+          (click)="deleteAgent(user._id)"
+          [icon]="faTrash"
+        ></fa-icon>
+      </td>
+    </tr>
+  </tbody>
+</table>

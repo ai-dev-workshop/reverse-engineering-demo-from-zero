@@ -1,0 +1,163 @@
+[{
+  "_id": {
+    "$oid": "64284a932d83af6acba6dc6b"
+  },
+  "name": "Jane Smith",
+  "email": "jane.smit@nh.com",
+  "phone": "+36301234567",
+  "image": "../../../../../assets/images/agent_jane.jpg",
+  "about": "Hello and welcome to the world of real estate! My name is Jane Smith, and I am a property agent with New Home Property. As a licensed professional, I am here to help you with all of your property buying, selling, and renting needs.",
+  "createdAt": {
+    "$date": "2023-04-01T15:15:31.984Z"
+  },
+  "updatedAt": {
+    "$date": "2023-05-02T09:45:00.102Z"
+  },
+  "__v": 13,
+  "properties": [
+    {
+      "$oid": "64209f3697f9e60417715e22"
+    },
+    {
+      "$oid": "64297032e395066bce0990c8"
+    },
+    {
+      "$oid": "642a8c50e5c9550a871f6bbf"
+    },
+    {
+      "$oid": "642a9026e5c9550a871f6be5"
+    },
+    {
+      "$oid": "642d24fbc64451b0041f58ab"
+    },
+    {
+      "$oid": "642d3cf72200a38c96cbc317"
+    },
+    {
+      "$oid": "642ffaf6e27612345963f7f7"
+    },
+    {
+      "$oid": "642ffbcde27612345963f805"
+    },
+    {
+      "$oid": "64301c343d879eba2938f8ef"
+    },
+    {
+      "$oid": "6433f1abe7c87855add69072"
+    },
+    {
+      "$oid": "6433f215e7c87855add69083"
+    },
+    {
+      "$oid": "6445075065d851e81878e6c7"
+    },
+    {
+      "$oid": "6450d76171775f414bb27a87"
+    }
+  ]
+},
+{
+  "_id": {
+    "$oid": "64284bc22d83af6acba6dc77"
+  },
+  "name": "Anette Goldstein",
+  "email": "a.gondstein@nh.com",
+  "phone": "+36705469856",
+  "image": "../../../../../assets/images/agent_anette.jpg",
+  "about": "When you work with me, you can expect a personalized approach tailored to your unique needs and goals. I will listen carefully to your requirements and preferences, and work tirelessly to help you achieve your real estate objectives.",
+  "createdAt": {
+    "$date": "2023-04-01T15:20:34.945Z"
+  },
+  "updatedAt": {
+    "$date": "2023-04-10T11:39:09.440Z"
+  },
+  "__v": 4,
+  "properties": [
+    {
+      "$oid": "6421cd8c620850fd17d31984"
+    },
+    {
+      "$oid": "642a8d11e5c9550a871f6bd2"
+    },
+    {
+      "$oid": "642d25c6c64451b0041f58bb"
+    },
+    {
+      "$oid": "642d392a2200a38c96cbc2d3"
+    },
+    {
+      "$oid": "6433f55df6a8cc6d016c0562"
+    }
+  ]
+},
+{
+  "_id": {
+    "$oid": "64284b102d83af6acba6dc6f"
+  },
+  "name": "Hannah Web",
+  "email": "hannah.web@nh.com",
+  "phone": "+36205468956",
+  "image": "../../../../../assets/images/agent_hannah.jpg",
+  "about": "Whether you are a first-time homebuyer, a seasoned investor, or a homeowner looking to sell, I am here to guide you through the entire process. I have a deep understanding of the local real estate market, and I can help you find the right property or buyer at the right price.",
+  "createdAt": {
+    "$date": "2023-04-01T15:17:36.491Z"
+  },
+  "updatedAt": {
+    "$date": "2023-04-10T12:13:10.373Z"
+  },
+  "__v": 5,
+  "properties": [
+    {
+      "$oid": "64209f3697f9e60417715e22"
+    },
+    {
+      "$oid": "642a8cc8e5c9550a871f6bca"
+    },
+    {
+      "$oid": "642d2557c64451b0041f58b3"
+    },
+    {
+      "$oid": "642d38b02200a38c96cbc2cb"
+    },
+    {
+      "$oid": "6433f924f6a8cc6d016c0585"
+    },
+    {
+      "$oid": "6433fd56f6a8cc6d016c05d0"
+    }
+  ]
+},
+{
+  "_id": {
+    "$oid": "64284b7d2d83af6acba6dc73"
+  },
+  "name": "John Hunt",
+  "email": "john.hunt@nh.com",
+  "phone": "+36506547896",
+  "image": "../../../../../assets/images/agent_john.jpg",
+  "about": "At New Home Property, we are committed to providing our clients with exceptional service and support. We understand that buying or selling a property can be a complex and overwhelming process, but we are here to make it as simple and stress-free as possible.",
+  "createdAt": {
+    "$date": "2023-04-01T15:19:25.187Z"
+  },
+  "updatedAt": {
+    "$date": "2023-04-10T11:52:49.715Z"
+  },
+  "__v": 5,
+  "properties": [
+    {
+      "$oid": "642a8bcbe5c9550a871f6bb4"
+    },
+    {
+      "$oid": "642a8f02e5c9550a871f6bdd"
+    },
+    {
+      "$oid": "642d2478c64451b0041f58a3"
+    },
+    {
+      "$oid": "642d38262200a38c96cbc2c0"
+    },
+    {
+      "$oid": "6433f891f6a8cc6d016c057d"
+    }
+  ]
+}]

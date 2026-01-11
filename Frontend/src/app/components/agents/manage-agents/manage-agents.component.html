@@ -1,0 +1,28 @@
+<table class="table table-striped">
+  <thead>
+    <tr>
+      <th scope="col">Agent name</th>
+      <th scope="col">Email</th>
+      <th scope="col">Phone</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr *ngFor="let agent of list$ | async">
+      <td>{{ agent.name }}</td>
+      <td>{{ agent.email }}</td>
+      <td>{{ agent.phone }}</td>
+      <td class="d-flex justify-content-start">
+        <fa-icon
+          class="px-3"
+          [routerLink]="['/agent-form/', agent._id]"
+          [icon]="faPencil"
+        ></fa-icon>
+        <fa-icon
+          class="px-3"
+          (click)="deleteAgent(agent._id)"
+          [icon]="faTrash"
+        ></fa-icon>
+      </td>
+    </tr>
+  </tbody>
+</table>

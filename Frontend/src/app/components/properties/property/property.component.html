@@ -1,0 +1,96 @@
+<div class="container-md my-5">
+  <div class="card mb-3">
+    <img
+      [src]="
+        property?.image
+          ? property?.image
+          : 'assets/images/house_placeholder.jpg'
+      "
+      class="card-img-top"
+      alt="Image from property"
+    />
+    <div class="card-body">
+      <h5 class="card-title">{{ property?.name }}</h5>
+      <p class="card-text">
+        {{ property?.description }}
+      </p>
+      <div class="container-fluid">
+        <div class="row">
+          <div class="col-lg-3 col-md-6 col-sm-12 property">
+            County: <span>{{ property?.county }}</span>
+          </div>
+          <div class="col-lg-3 col-md-6 col-sm-12 property">
+            City: <span>{{ property?.city }}</span>
+          </div>
+          <div class="col-lg-3 col-md-6 col-sm-12 property">
+            Rooms: <span>{{ property?.rooms }}</span>
+          </div>
+          <div class="col-lg-3 col-md-6 col-sm-12 property">
+            Garage: <span>{{ property?.garage }}</span>
+          </div>
+        </div>
+        <div class="row">
+          <div class="col-lg-3 col-md-6 col-sm-12 property">
+            Bathrooms: <span>{{ property?.bathrooms }}</span>
+          </div>
+          <div class="col-lg-3 col-md-6 col-sm-12 property">
+            Bedrooms: <span>{{ property?.bedrooms }}</span>
+          </div>
+          <div class="col-lg-3 col-md-6 col-sm-12 property">
+            Squaremeter: <span>{{ property?.squaremeter }}</span>
+          </div>
+          <div class="col-lg-3 col-md-6 col-sm-12 property">
+            Type: <span>{{ property?.type }}</span>
+          </div>
+        </div>
+        <div class="row">
+          <div class="col property">
+            Price:
+            <span>{{
+              property?.price | currency : "USD" : "symbol" : "1.0"
+            }}</span>
+          </div>
+        </div>
+      </div>
+    </div>
+    <section *ngIf="property?.agent" class="d-flex justify-content-center">
+      <div class="col-lg-7 col-md-7 col-sm-8">
+        <div class="card mb-3">
+          <img
+            [src]="
+              property?.agent?.image
+                ? property?.agent?.image
+                : 'assets/images/agent_placeholder.jpg'
+            "
+            class="card-img-top"
+            alt="Image from agent"
+            [routerLink]="['/agent', property?.agent?._id]"
+          />
+          <div class="card-body">
+            <h5
+              class="card-title"
+              [routerLink]="['/agent', property?.agent?._id]"
+            >
+              {{ property?.agent?.name }}
+            </h5>
+            <p class="card-text">
+              {{ property?.agent?.about }}
+            </p>
+            <div class="container-md">
+              <div class="row">
+                <div class="col-lg-6 col-md-12 col-sm-12 agent">
+                  <fa-icon [icon]="faPhone"></fa-icon
+                  ><span>{{ property?.agent?.phone }}</span>
+                </div>
+                <div class="col-lg-6 col-md-12 col-sm-12 agent">
+                  <fa-icon [icon]="faMailBulk"></fa-icon
+                  ><span>{{ property?.agent?.email }}</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </div>
+</div>

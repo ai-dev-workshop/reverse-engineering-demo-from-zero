@@ -1,0 +1,56 @@
+<table class="table table-striped">
+  <thead>
+    <tr>
+      <th scope="col">Property Name</th>
+      <th scope="col">Type</th>
+      <th scope="col">County</th>
+      <th scope="col">City</th>
+      <th scope="col">Rooms</th>
+      <th scope="col">Garage</th>
+      <th scope="col">Bathroom</th>
+      <th scope="col">Bedroom</th>
+      <th scope="col">SM</th>
+      <th scope="col">Price</th>
+      <th scope="col">Operations</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr
+      *ngFor="
+        let property of list
+          | paginate
+            : {
+                itemsPerPage: 10,
+                currentPage: pagination,
+                totalItems: allProperties
+              }
+      "
+    >
+      <td>{{ property.name }}</td>
+      <td>{{ property.type }}</td>
+      <td>{{ property.county }}</td>
+      <td>{{ property.city }}</td>
+      <td>{{ property.rooms }}</td>
+      <td>{{ property.garage }}</td>
+      <td>{{ property.bathrooms }}</td>
+      <td>{{ property.bedrooms }}</td>
+      <td>{{ property.squaremeter }}</td>
+      <td>{{ property.price }}</td>
+      <td class="d-flex justify-content-start">
+        <fa-icon
+          class="px-3"
+          [routerLink]="['/property-form/', property._id]"
+          [icon]="faPencil"
+        ></fa-icon>
+        <fa-icon
+          class="px-3"
+          (click)="deleteProperty(property._id)"
+          [icon]="faTrash"
+        ></fa-icon>
+      </td>
+    </tr>
+  </tbody>
+</table>
+<div class="d-flex justify-content-center">
+  <pagination-controls (pageChange)="renderPage($event)"></pagination-controls>
+</div>

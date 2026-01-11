@@ -1,0 +1,567 @@
+[{
+  "_id": {
+    "$oid": "642d25c6c64451b0041f58bb"
+  },
+  "image": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/377725776.jpg?k=36b301d4f0ad67f1d6a34c2811cdd2287391c2d9a6f4b7f36c03e79b20768115&o=&hp=1",
+  "name": "Total luxury",
+  "county": "Csongrád-Csanád",
+  "city": "Szeged",
+  "rooms": 10,
+  "garage": 2,
+  "bathrooms": 2,
+  "bedrooms": 3,
+  "squaremeter": 250,
+  "type": "Villa",
+  "price": 750000,
+  "description": "The master suite is a true oasis, with a king-size four-poster bed, a private balcony with panoramic views, and a spa-like bathroom with a soaking tub and a rain shower. The villa also features several outdoor living spaces, including a spacious terrace with comfortable lounges, a barbecue grill, and an al fresco dining area.",
+  "agent": {
+    "$oid": "64284bc22d83af6acba6dc77"
+  },
+  "createdAt": {
+    "$date": "2023-04-05T07:39:50.152Z"
+  },
+  "updatedAt": {
+    "$date": "2023-04-05T07:39:50.152Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6421cd8c620850fd17d31984"
+  },
+  "image": "https://www.leieringatlan.hu/images/ingatlan/irodak/baross.jpg",
+  "name": "Baroch Villa",
+  "county": "Békés",
+  "city": "Szarvas",
+  "rooms": 3,
+  "garage": 0,
+  "bathrooms": 1,
+  "bedrooms": 1,
+  "squaremeter": 75,
+  "type": "Villa",
+  "price": 95000,
+  "description": "Nestled on a hilltop overlooking the sparkling blue waters of the Mediterranean, this stunning villa offers the ultimate in luxury and privacy. As you step inside, you'll be greeted by an opulent interior featuring high ceilings, marble floors, and tasteful decor. ",
+  "createdAt": {
+    "$date": "2023-03-27T17:08:28.212Z"
+  },
+  "updatedAt": {
+    "$date": "2023-03-31T08:15:43.808Z"
+  },
+  "__v": 0,
+  "agent": {
+    "$oid": "64284b7d2d83af6acba6dc73"
+  }
+},
+{
+  "_id": {
+    "$oid": "642d24fbc64451b0041f58ab"
+  },
+  "image": "https://media-cdn.tripadvisor.com/media/vr-splice-j/09/f8/37/f3.jpg",
+  "name": "Mountain calm",
+  "county": "Pest",
+  "city": "Budapest",
+  "rooms": 8,
+  "garage": 2,
+  "bathrooms": 2,
+  "bedrooms": 2,
+  "squaremeter": 230,
+  "type": "Villa",
+  "price": 600000,
+  "description": "Nestled on a hilltop overlooking the sparkling blue waters of the Mediterranean, this stunning villa offers the ultimate in luxury and privacy. As you step inside, you'll be greeted by an opulent interior featuring high ceilings, marble floors, and tasteful decor. ",
+  "agent": {
+    "$oid": "64284a932d83af6acba6dc6b"
+  },
+  "createdAt": {
+    "$date": "2023-04-05T07:36:27.405Z"
+  },
+  "updatedAt": {
+    "$date": "2023-04-05T07:36:27.405Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6433f55df6a8cc6d016c0562"
+  },
+  "image": "https://ychef.files.bbci.co.uk/1280x720/p053m19p.jpg",
+  "name": "House in the forest",
+  "county": "Csongrád-Csanád",
+  "city": "Szeged",
+  "rooms": 3,
+  "garage": 1,
+  "bathrooms": 1,
+  "bedrooms": 1,
+  "squaremeter": 85,
+  "type": "Villa",
+  "price": 150000,
+  "description": "The villa also features several outdoor living spaces, including a spacious terrace with comfortable lounges, a barbecue grill, and an al fresco dining area. With its tranquil setting, luxurious amenities, and breathtaking natural beauty, this villa is the perfect place to escape and unwind.",
+  "agent": {
+    "$oid": "64284bc22d83af6acba6dc77"
+  },
+  "createdAt": {
+    "$date": "2023-04-10T11:39:09.163Z"
+  },
+  "updatedAt": {
+    "$date": "2023-04-10T11:39:09.163Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "642d38b02200a38c96cbc2cb"
+  },
+  "image": "https://www.homestratosphere.com/wp-content/uploads/2020/07/pretty-houses-july092020.jpg",
+  "name": "Old castle style",
+  "county": "Bács-Kiskun",
+  "city": "Kecskemét",
+  "rooms": 4,
+  "garage": 0,
+  "bathrooms": 1,
+  "bedrooms": 1,
+  "squaremeter": 90,
+  "type": "House",
+  "price": 65000,
+  "description": "Nestled among tall trees and lush greenery, this charming property exudes a tranquil and secluded feel that is perfect for those seeking a peaceful retreat. The exterior of the house boasts a rustic yet elegant design, with natural stone walls and a sloping shingled roof. ",
+  "agent": {
+    "$oid": "64284b102d83af6acba6dc6f"
+  },
+  "createdAt": {
+    "$date": "2023-04-05T09:00:32.610Z"
+  },
+  "updatedAt": {
+    "$date": "2023-04-05T09:00:32.610Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "642a8bcbe5c9550a871f6bb4"
+  },
+  "image": "https://w0.peakpx.com/wallpaper/775/224/HD-wallpaper-new-york-city-apartment-interior-american-style-interior-living-room-modern-interior-design-new-york.jpg",
+  "name": "American style apartman",
+  "county": "Pest",
+  "city": "Budapest",
+  "rooms": 3,
+  "garage": 0,
+  "bathrooms": 1,
+  "bedrooms": 1,
+  "squaremeter": 85,
+  "type": "Apartmant",
+  "price": 100000,
+  "description": "Located in the heart of a bustling urban center, this stylish apartment offers the perfect combination of convenience and comfort. As soon as you step inside, you'll be struck by the sleek and modern design, with clean lines, polished concrete floors, and a neutral color palette. ",
+  "agent": {
+    "$oid": "64284b7d2d83af6acba6dc73"
+  },
+  "createdAt": {
+    "$date": "2023-04-03T08:18:19.265Z"
+  },
+  "updatedAt": {
+    "$date": "2023-04-03T08:18:19.265Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6433f924f6a8cc6d016c0585"
+  },
+  "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjmmiXSLj89_WWHaJadvX7gV2FDyW8YviRtDYgBABFahOhFNp-PxzWjQe4jLNOdEwKTIDeBECcHdacyHe8WkP8LeTYwv-8Ivq38ZrDAVq3wTx5GmsEaDjhv8B6dUJqusLwfwlHRXSQmBSNj-KaMBNVLjzEwJeXvWfTSzOEMHfmaiPiqUCqD4d_Kj-_6/s824/A%20Brief%20Guide%20To%20Buying%20Your%20Dream%20House%203.jpeg",
+  "name": "Dream house",
+  "county": "Bács-Kiskun",
+  "city": "Kecskemét",
+  "rooms": 3,
+  "garage": 1,
+  "bathrooms": 1,
+  "bedrooms": 1,
+  "squaremeter": 110,
+  "type": "House",
+  "price": 180000,
+  "description": "Nestled in a leafy residential neighborhood, this charming apartment is the perfect escape from the hustle and bustle of the city. As you step inside, you'll be greeted by warm hardwood floors, comfortable furnishings, and soft lighting that create a cozy and inviting atmosphere. ",
+  "agent": {
+    "$oid": "64284b102d83af6acba6dc6f"
+  },
+  "createdAt": {
+    "$date": "2023-04-10T11:55:16.208Z"
+  },
+  "updatedAt": {
+    "$date": "2023-04-10T11:55:16.208Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "642d2557c64451b0041f58b3"
+  },
+  "image": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/331534665.jpg?k=2d373912a160797378699c9491af583b0138ceecc9c9b41cdf71de6ee71fc794&o=&hp=1",
+  "name": "Mediterran villa",
+  "county": "Pest",
+  "city": "Budapest",
+  "rooms": 5,
+  "garage": 1,
+  "bathrooms": 2,
+  "bedrooms": 1,
+  "squaremeter": 140,
+  "type": "Villa",
+  "price": 325000,
+  "description": "Nestled in the heart of a lush tropical paradise, this stunning villa offers the ultimate in luxurious island living. The exterior of the villa is a beautiful blend of traditional Balinese design and modern amenities, with thatched roofs, ornate carvings, and an infinity pool overlooking the jungle. ",
+  "agent": {
+    "$oid": "64284b102d83af6acba6dc6f"
+  },
+  "createdAt": {
+    "$date": "2023-04-05T07:37:59.857Z"
+  },
+  "updatedAt": {
+    "$date": "2023-04-05T07:37:59.857Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6433fd56f6a8cc6d016c05d0"
+  },
+  "image": "https://architecturebeast.com/wp-content/uploads/2014/09/Most_Beautiful_Houses_In_The_World_House_M_featured_on_architecture_beast_39.jpg",
+  "name": "LIttle villa",
+  "county": "Csongrád-Csanád",
+  "city": "Szeged",
+  "rooms": 2,
+  "garage": 0,
+  "bathrooms": 1,
+  "bedrooms": 1,
+  "squaremeter": 70,
+  "type": "Villa",
+  "price": 165000,
+  "description": "The villa also features several outdoor living spaces, including a large terrace with a heated pool, comfortable lounges, and an al fresco dining area. With its breathtaking views, luxurious amenities, and unbeatable location, this villa is the perfect place to escape and unwind in style.",
+  "agent": {
+    "$oid": "64284b102d83af6acba6dc6f"
+  },
+  "createdAt": {
+    "$date": "2023-04-10T12:13:10.109Z"
+  },
+  "updatedAt": {
+    "$date": "2023-04-10T12:13:10.109Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "642d3cf72200a38c96cbc317"
+  },
+  "image": "https://www.horvatorszagapartmanok.net/kepek/apartments/27915_8606_1651762895.jpg",
+  "name": "Peaceful weekend",
+  "county": "Pest",
+  "city": "Budapest",
+  "rooms": 2,
+  "garage": 0,
+  "bathrooms": 1,
+  "bedrooms": 1,
+  "squaremeter": 65,
+  "type": "Villa",
+  "price": 70000,
+  "description": "The villa features several bedrooms, each with its own en-suite bathroom, plush bedding, and stunning views of the surrounding landscape. The master suite is a true oasis, with a king-size four-poster bed, a private balcony with panoramic views, and a spa-like bathroom with a soaking tub and a rain shower. ",
+  "agent": {
+    "$oid": "64284a932d83af6acba6dc6b"
+  },
+  "createdAt": {
+    "$date": "2023-04-05T09:18:47.759Z"
+  },
+  "updatedAt": {
+    "$date": "2023-04-05T09:18:47.759Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6433f891f6a8cc6d016c057d"
+  },
+  "image": "https://res.cloudinary.com/dw4e01qx8/f_auto,q_auto/images/mgyml1ev69jiu5iopgaq",
+  "name": "Designed penthouse",
+  "county": "Bács-Kiskun",
+  "city": "Kecskemét",
+  "rooms": 4,
+  "garage": 2,
+  "bathrooms": 2,
+  "bedrooms": 2,
+  "squaremeter": 125,
+  "type": "Villa",
+  "price": 245000,
+  "description": "The gourmet kitchen is fully equipped with top-of-the-line appliances, granite countertops, and a large central island for cooking and entertaining. The villa features several bedrooms, each with its own en-suite bathroom, plush bedding, and stunning views of the surrounding landscape.",
+  "agent": {
+    "$oid": "64284b7d2d83af6acba6dc73"
+  },
+  "createdAt": {
+    "$date": "2023-04-10T11:52:49.512Z"
+  },
+  "updatedAt": {
+    "$date": "2023-04-10T11:52:49.512Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "642a8c50e5c9550a871f6bbf"
+  },
+  "image": "https://www.ehl.at/fileadmin/content/luxusimmobilien/Grand_Kinsky___1010_Wien/Grand_Kinsky_TOP_21_08.jpg",
+  "name": "Luxary apartman",
+  "county": "Pest",
+  "city": "Budapest",
+  "rooms": 4,
+  "garage": 1,
+  "bathrooms": 1,
+  "bedrooms": 1,
+  "squaremeter": 120,
+  "type": "Apartmant",
+  "price": 200000,
+  "description": "Nestled in a leafy residential neighborhood, this charming apartment is the perfect escape from the hustle and bustle of the city. As you step inside, you'll be greeted by warm hardwood floors, comfortable furnishings, and soft lighting that create a cozy and inviting atmosphere. ",
+  "agent": {
+    "$oid": "64284a932d83af6acba6dc6b"
+  },
+  "createdAt": {
+    "$date": "2023-04-03T08:20:32.643Z"
+  },
+  "updatedAt": {
+    "$date": "2023-04-03T08:20:32.643Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6420a01f97f9e60417715e2a"
+  },
+  "image": "https://media.istockphoto.com/id/1151833004/photo/beautiful-modern-house-with-a-large-garage-for-cars.jpg?s=612x612&w=0&k=20&c=ZuP1O_pbfRzuaVAq8LTlG_G7HA4TxwKjZaWQqLPb5rA=",
+  "name": "Modern penthouse",
+  "county": "Pest",
+  "city": "Budapest",
+  "rooms": 5,
+  "garage": 2,
+  "bathrooms": 2,
+  "bedrooms": 2,
+  "squaremeter": 170,
+  "type": "House",
+  "price": 300000,
+  "description": "Step inside and you'll find a spacious living area with warm hardwood floors, soaring ceilings, and large picture windows that let in plenty of natural light. The gourmet kitchen is a chef's dream, with top-of-the-line stainless steel appliances, granite countertops, and ample storage space. ",
+  "createdAt": {
+    "$date": "2023-03-26T19:42:23.629Z"
+  },
+  "updatedAt": {
+    "$date": "2023-03-30T10:20:37.836Z"
+  },
+  "__v": 0,
+  "agent": {
+    "$oid": "64284b102d83af6acba6dc6f"
+  }
+},
+{
+  "_id": {
+    "$oid": "642d392a2200a38c96cbc2d3"
+  },
+  "image": "https://devvlsnxxkrq9.cloudfront.net/prod/assets/_950xAUTO_crop_center-center_none/Miram-House-Barnet-Header-Image_2022-11-10-102451_skhi.jpg",
+  "name": "Country castle",
+  "county": "Békés",
+  "city": "Békéscsaba",
+  "rooms": 8,
+  "garage": 2,
+  "bathrooms": 2,
+  "bedrooms": 3,
+  "squaremeter": 190,
+  "type": "House",
+  "price": 230000,
+  "description": "The master suite is a peaceful sanctuary, with a comfortable king-size bed, a spa-like ensuite bathroom, and a private balcony with stunning views of the city skyline. Additional amenities include a state-of-the-art home theater, a fully equipped fitness center, and a rooftop terrace with a jacuzzi and panoramic views.",
+  "agent": {
+    "$oid": "64284bc22d83af6acba6dc77"
+  },
+  "createdAt": {
+    "$date": "2023-04-05T09:02:34.983Z"
+  },
+  "updatedAt": {
+    "$date": "2023-04-05T09:02:34.983Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "642a9026e5c9550a871f6be5"
+  },
+  "image": "https://www.livehome3d.com/assets/img/articles/design-house/how-to-design-a-house.jpg",
+  "name": "Luxary house",
+  "county": "Bács-Kiskun",
+  "city": "Kecskemét",
+  "rooms": 6,
+  "garage": 2,
+  "bathrooms": 2,
+  "bedrooms": 2,
+  "squaremeter": 175,
+  "type": "House",
+  "price": 300000,
+  "description": "The master suite is a luxurious oasis, featuring a cozy fireplace, a spa-like ensuite bathroom with a soaking tub, and a private balcony overlooking the verdant landscape. With its stunning surroundings, inviting interior, and modern amenities, this property is the perfect place to call home.",
+  "agent": {
+    "$oid": "64284b102d83af6acba6dc6f"
+  },
+  "createdAt": {
+    "$date": "2023-04-03T08:36:54.266Z"
+  },
+  "updatedAt": {
+    "$date": "2023-04-10T11:17:57.865Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "642a8f02e5c9550a871f6bdd"
+  },
+  "image": "https://inarkansas.s3.amazonaws.com/soiree/homes/img/2021/PIERCE_006_web-square.jpg",
+  "name": "Rural jewelry box",
+  "county": "Békés",
+  "city": "Szentes",
+  "rooms": 4,
+  "garage": 1,
+  "bathrooms": 1,
+  "bedrooms": 2,
+  "squaremeter": 110,
+  "type": "House",
+  "price": 130000,
+  "description": "Step inside and you'll be greeted by an open and airy living space, with polished concrete floors, towering ceilings, and floor-to-ceiling windows that flood the room with natural light. The gourmet kitchen is a chef's dream, with sleek stainless steel appliances, sparkling quartz countertops, and a large central island for entertaining.",
+  "agent": {
+    "$oid": "64284b7d2d83af6acba6dc73"
+  },
+  "createdAt": {
+    "$date": "2023-04-03T08:32:02.535Z"
+  },
+  "updatedAt": {
+    "$date": "2023-04-03T08:32:02.535Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "642d38262200a38c96cbc2c0"
+  },
+  "image": "https://media.istockphoto.com/id/1147674296/photo/single-family-new-construction-home-in-suburb-neighborhood-in-the-south.jpg?s=612x612&w=0&k=20&c=gbOVYr19rF3i1OoeBsA2rregI_jI8P8Npy6jQtztPII=",
+  "name": "Cozy cottage",
+  "county": "Békés",
+  "city": "Békéscsaba",
+  "rooms": 4,
+  "garage": 0,
+  "bathrooms": 1,
+  "bedrooms": 1,
+  "squaremeter": 97,
+  "type": "House",
+  "price": 105000,
+  "description": "Step inside and you'll be greeted by an open and airy living space, with soaring ceilings, polished concrete floors, and floor-to-ceiling windows that let in plenty of natural light. The gourmet kitchen is a chef's dream, with state-of-the-art appliances, granite countertops, and a large central island for cooking and entertaining. ",
+  "agent": {
+    "$oid": "64284b7d2d83af6acba6dc73"
+  },
+  "createdAt": {
+    "$date": "2023-04-05T08:58:14.006Z"
+  },
+  "updatedAt": {
+    "$date": "2023-04-05T08:58:14.006Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "642a8d11e5c9550a871f6bd2"
+  },
+  "image": "https://media.equityapartments.com/images/c_crop,x_0,y_0,w_1920,h_1080/c_fill,w_737,h_414/q_auto,f_auto/4227-21/radius-koreatown-apartments-exterior",
+  "name": "Modern apartman",
+  "county": "Bács-Kiskun",
+  "city": "Kecskemét",
+  "rooms": 3,
+  "garage": 2,
+  "bathrooms": 1,
+  "bedrooms": 1,
+  "squaremeter": 75,
+  "type": "Apartmant",
+  "price": 175000,
+  "description": "As you step inside, you'll be greeted by warm hardwood floors, comfortable furnishings, and soft lighting that create a cozy and inviting atmosphere. The living area features a comfortable sofa and armchairs, perfect for relaxing after a long day, and a flat-screen TV for entertainment. ",
+  "agent": {
+    "$oid": "64284bc22d83af6acba6dc77"
+  },
+  "createdAt": {
+    "$date": "2023-04-03T08:23:45.418Z"
+  },
+  "updatedAt": {
+    "$date": "2023-04-03T08:23:45.418Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "64209f3697f9e60417715e22"
+  },
+  "image": "https://i.pinimg.com/originals/c1/f9/5a/c1f95a5d814bb204e25a4f72ee6142b5.jpg",
+  "name": "Modern farmhouse",
+  "county": "Békés",
+  "city": "Szeged",
+  "rooms": 4,
+  "garage": 1,
+  "bathrooms": 1,
+  "bedrooms": 2,
+  "squaremeter": 145,
+  "type": "Villa",
+  "price": 240000,
+  "description": "Nestled among tall trees and lush greenery, this charming property exudes a tranquil and secluded feel that is perfect for those seeking a peaceful retreat. The exterior of the house boasts a rustic yet elegant design, with natural stone walls and a sloping shingled roof. ",
+  "createdAt": {
+    "$date": "2023-03-26T19:38:30.305Z"
+  },
+  "updatedAt": {
+    "$date": "2023-05-17T06:36:49.066Z"
+  },
+  "__v": 0,
+  "agent": {
+    "$oid": "64284a932d83af6acba6dc6b"
+  }
+},
+{
+  "_id": {
+    "$oid": "642a8cc8e5c9550a871f6bca"
+  },
+  "image": "https://pix10.agoda.net/hotelImages/103/1030438/1030438_15081214210034117680.png?ca=5&ce=1&s=1024x768",
+  "name": "Suburban apartment",
+  "county": "Csongrád-Csanád",
+  "city": "Szeged",
+  "rooms": 3,
+  "garage": 1,
+  "bathrooms": 1,
+  "bedrooms": 1,
+  "squaremeter": 98,
+  "type": "Apartmant",
+  "price": 150000,
+  "description": "The fully equipped kitchen features stainless steel appliances, quartz countertops, and plenty of storage space. The bedroom is a cozy oasis, with a plush queen-size bed, soft lighting, and blackout curtains for a restful night's sleep.",
+  "agent": {
+    "$oid": "64284b102d83af6acba6dc6f"
+  },
+  "createdAt": {
+    "$date": "2023-04-03T08:22:32.298Z"
+  },
+  "updatedAt": {
+    "$date": "2023-04-03T08:22:32.298Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "642d2478c64451b0041f58a3"
+  },
+  "image": "https://media-cdn.tripadvisor.com/media/vr-splice-j/0b/c0/06/c4.jpg",
+  "name": "Ddelightful Villa with pool",
+  "county": "Békés",
+  "city": "Békéscsaba",
+  "rooms": 4,
+  "garage": 1,
+  "bathrooms": 1,
+  "bedrooms": 1,
+  "squaremeter": 110,
+  "type": "Villa",
+  "price": 260000,
+  "description": "The villa also features several outdoor living spaces, including a spacious terrace with comfortable lounges, a barbecue grill, and an al fresco dining area. With its tranquil setting, luxurious amenities, and breathtaking natural beauty, this villa is the perfect place to escape and unwind.",
+  "agent": {
+    "$oid": "64284b7d2d83af6acba6dc73"
+  },
+  "createdAt": {
+    "$date": "2023-04-05T07:34:16.285Z"
+  },
+  "updatedAt": {
+    "$date": "2023-04-05T07:34:16.285Z"
+  },
+  "__v": 0
+}]

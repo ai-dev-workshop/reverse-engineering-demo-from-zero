@@ -1,0 +1,143 @@
+<form
+  class="row form-bg"
+  [formGroup]="searchForm"
+  (ngSubmit)="searchProperty()"
+>
+  <div class="col-md-3">
+    <label for="type" class="form-label">Type</label>
+    <select
+      class="form-select mb-3"
+      formControlName="type"
+      aria-label="Default select example"
+    >
+      <option value="">Choose property type...</option>
+      <option value="Apartmant">Apartmant</option>
+      <option value="House">House</option>
+      <option value="Villa">Villa</option>
+    </select>
+  </div>
+  <div class="col-md-3">
+    <label for="county" class="form-label">County</label>
+    <select
+      class="form-select"
+      formControlName="county"
+      aria-label="Default select example"
+    >
+      <option value="">Please select</option>
+      <option value="Bács-Kiskun">Bács-Kiskun</option>
+      <option value="Pest">Pest</option>
+      <option value="Csongrád-Csanád">Csongrád-Csanád</option>
+      <option value="Békés">Békés</option>
+    </select>
+  </div>
+  <div class="col-md-3">
+    <label for="city" class="form-label">City</label>
+    <input type="text" class="form-control" id="city" formControlName="city" />
+  </div>
+  <div class="col-md-3">
+    <label for="garage" class="form-label">Garage</label>
+    <input
+      type="number"
+      class="form-control"
+      id="garage"
+      formControlName="garage"
+    />
+  </div>
+  <div class="col-md-3">
+    <label for="rooms" class="form-label">Rooms</label>
+    <input
+      type="number"
+      class="form-control"
+      id="rooms"
+      formControlName="rooms"
+    />
+  </div>
+  <div class="col-md-3">
+    <label for="pricefrom" class="form-label">Price from</label>
+    <input
+      type="number"
+      class="form-control"
+      id="pricefrom"
+      formControlName="priceFrom"
+    />
+  </div>
+  <div class="col-md-3">
+    <label for="priceto" class="form-label">Price to</label>
+    <input
+      type="number"
+      class="form-control"
+      id="priceto"
+      formControlName="priceTo"
+    />
+  </div>
+  <div class="col-md-3 mt-md-5 text-center">
+    <button type="submit" class="btn btn-primary">Search</button>
+  </div>
+  <div class="col-md-3">
+    <label for="sort-by-price" class="form-label">Sort by price</label>
+    <button
+      type="button"
+      [ngClass]="priceAscendingSort ? 'sort-active' : 'sort-btn'"
+      class="sort-btn btn btn-primary"
+      (click)="priceAscendingOrder()"
+    >
+      <fa-icon class="sort-icons" [icon]="faArrowUpWideShort"></fa-icon>
+    </button>
+    <button
+      type="button"
+      [ngClass]="priceDescendingSort ? 'sort-active' : 'sort-btn'"
+      class="sort-btn btn btn-primary"
+      (click)="priceDescendingOrder()"
+    >
+      <fa-icon class="sort-icons" [icon]="faArrowUpShortWide"></fa-icon>
+    </button>
+  </div>
+  <div class="col-md-3">
+    <label for="sort-by-price" class="form-label">Sort by squaremeter</label>
+    <button
+      type="button"
+      [ngClass]="sqrAscendingSort ? 'sort-active' : 'sort-btn'"
+      class="sort-btn btn btn-primary"
+      (click)="sqrAscendingOrder()"
+    >
+      <fa-icon class="sort-icons" [icon]="faArrowUpWideShort"></fa-icon>
+    </button>
+    <button
+      type="button"
+      [ngClass]="sqrDescendingSort ? 'sort-active' : 'sort-btn'"
+      class="sort-btn btn btn-primary"
+      (click)="sqrDescendingOrder()"
+    >
+      <fa-icon class="sort-icons" [icon]="faArrowUpShortWide"></fa-icon>
+    </button>
+  </div>
+</form>
+<div class="d-flex justify-content-center fw-bold">
+  <pagination-controls
+    (pageChange)="renderPage($event)"
+    [maxSize]="7"
+    [directionLinks]="true"
+    [autoHide]="true"
+    [responsive]="true"
+  ></pagination-controls>
+</div>
+<div class="card-container">
+  <h3 class="text-center my-3" *ngIf="list.length == 0">
+    No result, please use another search
+  </h3>
+  <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 row-cols-xl-4 g-3">
+    <div
+      *ngFor="
+        let p of list
+          | paginate
+            : {
+                itemsPerPage: 10,
+                currentPage: pagination,
+                totalItems: allProperties
+              }
+      "
+    >
+      <app-property-card [property]="p"></app-property-card>
+    </div>
+  </div>
+</div>

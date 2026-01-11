@@ -1,0 +1,17 @@
+<div class="card rounded-0" style="max-width: 18rem">
+  <img
+    [src]="agent.image"
+    class="card-img-top rounded-0"
+    alt="Photo of agent"
+    [routerLink]="['/agent', agent._id]"
+  />
+  <div class="card-body">
+    <h5 class="card-title text-center title-color">{{ agent.name }}</h5>
+    <p class="card-text text-center">
+      <fa-icon [icon]="faPhone"></fa-icon>{{ agent.phone }}
+    </p>
+    <p class="card-text text-center">
+      <fa-icon [icon]="faMailBulk"></fa-icon>{{ agent.email }}
+    </p>
+  </div>
+</div>
